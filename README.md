@@ -123,5 +123,3 @@ Nuclei will automatically scan all listed targets.
 This repository is intended for **educational and authorized security testing purposes only**.
 
 ---
-
-## ✅ End of Guide
